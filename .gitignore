@@ -1,0 +1,6 @@
+project.env
+*.pem
+*.key
+.aws/
+credentials
+__pycache__/
